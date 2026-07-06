@@ -30,25 +30,3 @@ def parse_ashby(url):
 url = "https://jobs.ashbyhq.com/ramp/e577622f-6657-4e53-8941-b3a774b04448"
 ashby_job = parse_ashby(url)
 print(ashby_job)
-
-
-
-
-
-
-"""response2 = requests.get(url)
-if response2.status_code == 200:
-    html = response2.text
-    try: 
-        file = open("job.html", "w")
-        file.write(html)
-        if "Systems Engineer Summer 2027 Intern" in html:
-            print("Found the string. Outputted text in the file")
-    except FileNotFoundError as e:
-        print("error: ", e)
-    finally: 
-        file.close()
-
-
-else:
-    print(f"Failed to retrive. Status code: {response.status_code}")"""
